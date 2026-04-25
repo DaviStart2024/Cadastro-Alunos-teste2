@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alunos</title>
+       <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id ="cadastros">
+    </div>
+        <h1>Cadastro Escolar</h1>
+        <input type="text" id="nomeInput" placeholder="Nome completo" >
+        <br>
+        <input type="number" id="idadeInput" placeholder="Idade">
+        <br>
+        <input type="text" id="emailInput" placeholder="Email">
+        <br>
+        <br>
+        <br>
+        <br>
+        <label><strong>Curso em andamento:</strong></label>
+        <br>
+        <select name="cursos" id="CursosAluno">
+        <option value="selecionar">Selecionar</option>
+        <option value="Desenvolvimetno de Sistemas">Desenvolvimetno de sistemas</option>
+        <option value="opcao2"> Técnico em Eletrotécnica</option>
+        <option value="opcao3">Mecânica e Automotiva</option>
+        <option value="opcao4">Construção e Design</option>
+        
+        </select>
+        <br>
+        
+        <button id="botaoEnviar" value ="Enviar" onclick="sistema()">Enviar</button>
+        <br>
+        <p id="Mensagem"></p>
+    </div>
+     <script src="script.js"></script>
+</body>
+</html>

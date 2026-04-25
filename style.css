@@ -1,0 +1,42 @@
+body{
+    background-color:rgb(211, 144, 20);
+    font-family: Arial, sans-serif;
+    margin-top: 150px;
+    text-align: center;
+}
+
+input{
+border-radius: 6px;
+margin-top: 10px;
+box-shadow: 12px;
+padding:20px;
+border: none
+}
+
+button{
+    padding:10px;
+    margin: 15px;
+    border: none;
+    background: rgb(109, 114, 106);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 120px;
+}
+
+button:hover{
+    background-color:rgb(83, 81, 77); 
+}
+
+select{
+     padding:15px;
+    margin: 15px;
+    border: none;
+    border-radius: 5px;
+}
+label{
+    font-size: 25px;
+}
+p{
+  font-size: 20px;  
+}
